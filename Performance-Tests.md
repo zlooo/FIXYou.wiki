@@ -7,6 +7,7 @@ I do not have the hardware required to do extensive and proper performance tests
 I've done those tests using 2 physical machines, connected directly by network cable(no switch or hub). First PC was running measured fix engine and the other very simple, netty based fix message sending app. Both are actually [performance_tester](https://github.com/zlooo/FIXYou-tools/tree/master/performance_tester) just run with different params:
 * fix engine - fixyou/quickfix acceprot -s newOrderSingleReceiving
 * message sender - probe initiator -s newOrderSingleSending -t [number of test messages] -w [number of warmup messages]
+
 Code is available [here](https://github.com/zlooo/FIXYou-tools/tree/master/performance_tester), you can check it out or run the test yourself.
 
 Machine specs:
@@ -20,6 +21,20 @@ Machine specs:
   * ram - 8GB
   * network card - 1Gb
   * os - windows 10
+
+## Running the test
+Each test run consist of warmup messages, which processing time is not measured, and normal messages. Time has been measured by means of `System.nanoTime()`, start time after messages have been prepared and are ready to be sent, end time once last execution report has been received.
+
+Each run has been done 10 times, logging out, disconnecting, connecting and logging back in again between iterations. Resulting value is an average of all iterations.
+
+As you can see in [[results|Performance-Tests#results]], I've tested FIXYou and Quickfix using different combination of number of warmup and normal messages
+* warmup 1000, normal 1000
+* warmup 2000, normal 5000
+* warmup 3000, normal 10000
+* warmup 5000, normal 20000
+* warmup 10000, normal 100000
+* warmup 20000, normal 200000
+* warmup 50000, normal 500000
 # Scenarios
 ## newOrderSingleSending
 This scenario consists of following steps
