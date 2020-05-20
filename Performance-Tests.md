@@ -4,7 +4,7 @@ I do not have the hardware required to do extensive and proper performance tests
 [[Scenario 1 - newOrderSingleSending|Performance-Tests#newordersinglesending]]
 # Methodology
 ## Setup
-I've done those tests using 2 physical machines, connected directly by network cable(no switch or hub). First PC was running measured fix engine and the other very simple, netty based fix message sending app. Both are actually [performance_tester](https://github.com/zlooo/FIXYou-tools/tree/master/performance_tester) just run with different params:
+I've done those tests using 2 physical machines, connected directly by network cable(no switch or hub). First PC was running fix engine and the other very simple, netty based fix message sending app. Both are actually [performance_tester](https://github.com/zlooo/FIXYou-tools/tree/master/performance_tester) just run with different params:
 * fix engine - fixyou/quickfix acceprot -s newOrderSingleReceiving
 * message sender - probe initiator -s newOrderSingleSending -t [number of test messages] -w [number of warmup messages]
 
@@ -43,3 +43,5 @@ This scenario consists of following steps
 3. Send burst of NewOrderSingle messages, burst size is configured by -t option
 4. For every NewOrderSingle message 3 ExecutionReport messages are expected, clordId field is used to match ExecutionReport to NewOrderSinge
 5. Once all NewOrderSingle are sent, wait for all ExecutionReports to arrive
+
+Want to see results for more scenarios? Please [let me know](https://github.com/zlooo/FIXYou#contact-info-), I'll try to make that happen
