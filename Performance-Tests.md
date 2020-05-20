@@ -38,8 +38,8 @@ As you can see in [[results|Performance-Tests#results]], I've tested FIXYou and 
 # Scenarios
 ## newOrderSingleSending
 This scenario consists of following steps
-1.Send login message with no credentials
-2.Wait for login response from FIXYou/Quickfix
-3.Send burst of NewOrderSingle messages, burst size is configured by -t option
-4.For every NewOrderSingle message 3 ExecutionReport messages are expected, clordId field is used to match ExecutionReport to NewOrderSinge
-5.Once all NewOrderSingle are sent, wait for all ExecutionReports to arrive
+1. Send login message with no credentials
+2. Wait for login response from FIXYou/Quickfix
+3. Send burst of NewOrderSingle messages, burst size is configured by -t option
+4. For every NewOrderSingle message 3 ExecutionReport messages are expected, clordId field is used to match ExecutionReport to NewOrderSinge
+5. Once all NewOrderSingle are sent, wait for all ExecutionReports to arrive
