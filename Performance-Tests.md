@@ -1,5 +1,5 @@
 # General notes
-I do not have the hardware required to do extensive and proper performance tests. My private 6 or 7 years old PC has to do so please do not treat numbers that you see as absolute max, by themselves they are practically meaningless. Instead, the purpose is to compare FIXYou with other fix engines, like Quickfix, so that you might get a hint on what to expect out of FIXYou.
+I do not have the hardware required to do extensive and proper performance tests. My 6 or 7 years old PC has to do so please do not treat numbers that you see as absolute max, by themselves they are practically meaningless. Instead, the purpose is to compare FIXYou with other fix engines, like Quickfix, so that you might get a hint on what to expect out of FIXYou.
 # Results
 [[Scenario 1 - newOrderSingleSending|Performance-Tests#newordersinglesending]]
 # Methodology
