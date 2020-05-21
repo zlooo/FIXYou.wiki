@@ -5,14 +5,14 @@ I do not have the hardware required to do extensive and proper performance tests
 # Methodology
 ## Setup
 I've done those tests using 2 physical machines, connected directly by network cable(no switch or hub). First PC was running fix engine and the other very simple, netty based fix message sending app. Both are actually [performance_tester](https://github.com/zlooo/FIXYou-tools/tree/master/performance_tester) just run with different params:
-* fix engine - fixyou/quickfix acceprot -s newOrderSingleReceiving
+* fix engine - fixyou/quickfix acceptor -s newOrderSingleReceiving
 * message sender - probe initiator -s newOrderSingleSending -t [number of test messages] -w [number of warmup messages]
 
 Code is available [here](https://github.com/zlooo/FIXYou-tools/tree/master/performance_tester), you can check it out or run the test yourself.
 
 Machine specs:
 * fix engine
-  * cpu - intel [will give you precise model just need to check]
+  * cpu - intel core i5-4690K
   * ram - 8GB
   * network card - 1Gb
   * os - windows 10
