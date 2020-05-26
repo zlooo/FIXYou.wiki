@@ -1,7 +1,7 @@
 # General notes
-I do not have the hardware required to do extensive and proper performance tests. My 6 or 7 years old PC has to do so please do not treat numbers that you see as absolute max, by themselves they are practically meaningless. Instead, the purpose is to compare FIXYou with other fix engines, like Quickfix, so that you might get a hint on what to expect out of FIXYou.
+I do not have the hardware required to do extensive and proper performance tests. My 6 or 7 years old PC has to do so please do not treat numbers that you see as absolute max, by themselves they are practically meaningless. Instead, the purpose is to compare FIXYou with other fix engines, like Quickfix, so that you might get a hint on what to expect out of FIXYou. I've tried my best to keep conditions the same for every fix engine that's compared and to keep configuration comparable.
 # Results
-[[Scenario 1 - newOrderSingleSending|Performance-Tests#newordersinglesending]]
+[[Scenario 1 - newOrderSingleSending no persistence|Performance-Tests#newordersinglesending]]
 # Methodology
 ## Setup
 I've done those tests using 2 physical machines, connected directly by network cable(no switch or hub). First PC was running fix engine and the other very simple, netty based fix message sending app. Both are actually [performance_tester](https://github.com/zlooo/FIXYou-tools/tree/master/performance_tester) just run with different params:
@@ -22,7 +22,7 @@ Machine specs:
   * network card - 1Gb
   * os - windows 10
 
-I've also done the same test but with both acceptor and initiator on the same machine, fix engine specs.
+I've also done the same test but with both acceptor and initiator on the same machine, fix engine specs. Results are marked with `local` suffix.
 ## Dictionary and performance
 One more set of tests I've run is using FIXYou as acceptor but with minimal dictionary. It consisted of just couple of messages, logon, new order single, execution report and logout. Additionally every message had only minimal set of fields defined. Here are the results.
 ## Running the test
