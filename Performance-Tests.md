@@ -22,10 +22,13 @@ Machine specs:
   * network card - 1Gb
   * os - windows 10
 
+I've also done the same test but with both acceptor and initiator on the same machine, fix engine specs.
+## Dictionary and performance
+One more set of tests I've run is using FIXYou as acceptor but with minimal dictionary. It consisted of just couple of messages, logon, new order single, execution report and logout. Additionally every message had only minimal set of fields defined. Here are the results.
 ## Running the test
 Each test run consist of warmup messages, which processing time is not measured, and normal messages. Time has been measured by means of `System.nanoTime()`, start time after messages have been prepared and are ready to be sent, end time once last execution report has been received.
 
-Each run has been done 10 times, logging out, disconnecting, connecting and logging back in again between iterations. Resulting value is an average of all iterations.
+Each run has been done 10 times, logging out, disconnecting, connecting and logging back in again between iterations. Resulting value is a median of all iterations.
 
 As you can see in [[results|Performance-Tests#results]], I've tested FIXYou and Quickfix using different combination of number of warmup and normal messages
 * warmup 1000, normal 1000
