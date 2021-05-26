@@ -38,6 +38,7 @@ This scenario consists of following steps
 3. Send burst of NewOrderSingle messages, burst size is configured by -t option
 4. For every NewOrderSingle message 3 ExecutionReport messages are expected, clordId field is used to match ExecutionReport to NewOrderSinge
 5. Once all NewOrderSingle are sent, wait for all ExecutionReports to arrive
+
 Combinations of warmup and normal messages tested
 * warmup 1000, normal 1000
 * warmup 2000, normal 5000
@@ -58,6 +59,7 @@ This scenario cosists of following steps
 3. Send Quote Request message, type `R`
 4. Wait for specified number of Quote, type `S`, messages
 5. Send Quote Cancel message, type `Z`
+
 Combinations of warmup and normal messages tested
 * warmup 30000, normal 30000
 * warmup 60000, normal 150000
