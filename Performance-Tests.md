@@ -68,10 +68,13 @@ Combinations of warmup and normal messages tested
 * warmup 300000, normal 3000000
 * warmup 600000, normal 6000000
 * warmup 1500000, normal 15000000
+
 Unfortunately neither Quickfix nor Fixio could handle higher amounts of messages. Despite `-Xmx5g` setting both errored out with `OutOfMemoryError: GC Overhead Limit Exceeded`
 ### local
 ![](http://strony.toya.net.pl/~smokwawelski/localQuoteStreaming.JPG)
 ### 2 machines
 ![](http://strony.toya.net.pl/~smokwawelski/2MachinesQuoteStreaming.JPG)
 
+
+***
 Want to see results for more scenarios? Please [let me know](https://github.com/zlooo/FIXYou#contact-info-), I'll try to make that happen
