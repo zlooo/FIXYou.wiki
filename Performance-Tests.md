@@ -8,7 +8,7 @@ I've done those tests using 2 physical machines, connected directly by network c
 * fix engine - fixyou/quickfix acceptor -s newOrderSingleReceiving
 * message sender - probe initiator -s newOrderSingleSending -t [number of test messages] -w [number of warmup messages]
 
-Code is available [here](https://github.com/zlooo/FIXYou-tools/tree/master/performance_tester), you can check it out or run the test yourself.
+Code is available [here](https://github.com/zlooo/FIXYou-tools/tree/master/performance_tester), you can check it out or run the test yourself. Scripts that help to automate running mutliple runs of performance tests are also available on referenced repository.
 
 Machine specs:
 * fix engine
@@ -23,10 +23,8 @@ Machine specs:
   * os - windows 10
 
 I've also done the same test but with both acceptor and initiator on the same machine, fix engine specs. Results are marked with `local` suffix.
-## Dictionary and performance
-One more set of tests I've run is using FIXYou as acceptor but with minimal dictionary. It consisted of just couple of messages, logon, new order single, execution report and logout. Additionally every message had only minimal set of fields defined. Here are the results.
 ## Running the test
-Each test run consist of warmup messages, which processing time is not measured, and normal messages. Time has been measured by means of `System.nanoTime()`, start time after messages have been prepared and are ready to be sent, end time once last execution report has been received.
+Before whole suite a warmup consisting of 100000 messages has been run. Each test run consist of warmup messages as well, which processing time is not measured, followed by normal messages. Time has been measured by means of `System.nanoTime()`, start time after messages have been prepared and are ready to be sent, end time once last expected message has been received.
 
 Each run has been done 10 times, logging out, disconnecting, connecting and logging back in again between iterations. Resulting value is a median of all iterations.
 
@@ -46,5 +44,7 @@ This scenario consists of following steps
 3. Send burst of NewOrderSingle messages, burst size is configured by -t option
 4. For every NewOrderSingle message 3 ExecutionReport messages are expected, clordId field is used to match ExecutionReport to NewOrderSinge
 5. Once all NewOrderSingle are sent, wait for all ExecutionReports to arrive
+### local
+![](http://strony.toya.net.pl/~smokwawelski/localNewOrderSingle.JPG)
 
 Want to see results for more scenarios? Please [let me know](https://github.com/zlooo/FIXYou#contact-info-), I'll try to make that happen
