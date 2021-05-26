@@ -45,6 +45,6 @@ This scenario consists of following steps
 4. For every NewOrderSingle message 3 ExecutionReport messages are expected, clordId field is used to match ExecutionReport to NewOrderSinge
 5. Once all NewOrderSingle are sent, wait for all ExecutionReports to arrive
 ### local
-![](http://strony.toya.net.pl/~smokwawelski/localNewOrderSingle.JPG)
+
 
 Want to see results for more scenarios? Please [let me know](https://github.com/zlooo/FIXYou#contact-info-), I'll try to make that happen
