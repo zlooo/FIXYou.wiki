@@ -2,6 +2,7 @@
 I do not have the hardware required to do extensive and proper performance tests. My 6 or 7 years old PC has to do so please do not treat numbers that you see as absolute max, by themselves they are practically meaningless. Instead, the purpose is to compare FIXYou with other fix engines, like Quickfix, so that you might get a hint on what to expect out of FIXYou. I've tried my best to keep conditions the same for every fix engine that's compared and to keep configuration comparable.
 # Results
 [[Scenario 1 - newOrderSingleSending no persistence|Performance-Tests#newordersinglesending]]
+[[Scenario 2 - quoteStreaming no persistence|Performance-Tests#quotestreaming]]
 # Methodology
 ## Setup
 I've done those tests using 2 physical machines, connected directly by network cable(no switch or hub). First PC was running fix engine and the other very simple, netty based fix message sending app. Both are actually [performance_tester](https://github.com/zlooo/FIXYou-tools/tree/master/performance_tester) just run with different params:
@@ -51,7 +52,8 @@ Combinations of warmup and normal messages tested
 ![](http://strony.toya.net.pl/~smokwawelski/localNewOrderSingle.JPG)
 ### 2 machines
 ![](http://strony.toya.net.pl/~smokwawelski/2MachinesNewOrderSingle.JPG)
-In this scenarion FIXYou is not spectacularly better but all in all it is on top
+
+In this scenarion FIXYou is not spectacularly better but all in all it is on top.
 ## quoteStreaming
 This scenario cosists of following steps
 1. Send login message with no credentials
