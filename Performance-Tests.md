@@ -49,9 +49,9 @@ Combinations of warmup and normal messages tested
 * warmup 20000, normal 200000
 * warmup 50000, normal 500000
 ### local
-![](http://strony.toya.net.pl/~smokwawelski/localNewOrderSingle.JPG)
+![](http://strony.toya.net.pl/~smokwawelski/fixyou/performance/localNewOrderSingle.JPG)
 ### 2 machines
-![](http://strony.toya.net.pl/~smokwawelski/2MachinesNewOrderSingle.JPG)
+![](http://strony.toya.net.pl/~smokwawelski/fixyou/performance/2MachinesNewOrderSingle.JPG)
 
 In this scenarion FIXYou is not spectacularly better but all in all it is on top.
 ## quoteStreaming
@@ -73,9 +73,9 @@ Combinations of warmup and normal messages tested
 
 Unfortunately neither Quickfix nor Fixio could handle higher amounts of messages. Despite `-Xmx5g` setting both errored out with `OutOfMemoryError: GC Overhead Limit Exceeded`
 ### local
-![](http://strony.toya.net.pl/~smokwawelski/localQuoteStreaming.JPG)
+![](http://strony.toya.net.pl/~smokwawelski/fixyou/performance/localQuoteStreaming.JPG)
 ### 2 machines
-![](http://strony.toya.net.pl/~smokwawelski/2MachinesQuoteStreaming.JPG)
+![](http://strony.toya.net.pl/~smokwawelski/fixyou/performance/2MachinesQuoteStreaming.JPG)
 
 
 ***
